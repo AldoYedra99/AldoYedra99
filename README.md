@@ -5,7 +5,7 @@
 </div>
 
 <h3 align="center">
-  Hola, soy el Ing Aldo
+  Hola, soy Aldo
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 </h3>
 
